@@ -1,0 +1,48 @@
+# LangChain Core
+langchain
+langchain-core
+langchain-community
+langchain-classic
+
+# LLM Provider Integrations
+langchain-groq
+langchain-nvidia-ai-endpoints
+langchain-mistralai
+langchain-huggingface
+
+# Environment Variables
+python-dotenv
+
+# API & Backend
+fastapi
+uvicorn
+pydantic
+httpx
+
+# Document Processing
+pypdf
+docx2txt
+unstructured
+
+# Embeddings & Vector Databases
+sentence-transformers
+faiss-cpu
+chromadb
+
+# Data Processing
+numpy
+pandas
+
+# Tokenization
+tiktoken
+
+# Web Search / Scraping
+beautifulsoup4
+requests
+
+# UI
+streamlit
+
+# Jupyter & Development
+ipykernel
+jupyter
